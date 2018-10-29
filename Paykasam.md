@@ -1,0 +1,1 @@
+# Paykasa Türkiye resmi satış yeri olan sitemiz üzerinden sabah 09:00 - 02:00 arası paykasa kart alımlarınızı yapabilirsiniz. [paykasa](https://www.paykasa365.net/) EN UCUZ FİYAT GARANTİSİ İLE PAYKASA365.NET 'TE
