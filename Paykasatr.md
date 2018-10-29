@@ -1,0 +1,1 @@
+Paykasa, internet aracılığı ile gerçekleştirecek olduğunuz harcamalar için sizlere sunulmaktadır olan bir ön ödemeli bir alışveriş kartıdır. Gelir durumunuza uygun paykasa fiyatları ile bu karta sahip olma imkanını sizlere sunmuş bulunuyoruz. www.paykasa365.net
